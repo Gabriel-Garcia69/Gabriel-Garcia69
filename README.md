@@ -42,7 +42,7 @@ Diseño y desarrollo aplicaciones web y móviles para negocios: tiendas en líne
 | [**Endlez**](https://endlez.com.mx) | API de un e-commerce de moda: catálogo, carrito, pedidos, pagos con Mercado Pago y guías de envío con Pakke. *En equipo.* | ASP.NET Core 8 · EF Core · SQL Server · JWT |
 | [**EventsG**](https://gabriel-garcia69.github.io/#eventsg) | Panel para administrar eventos, empresas, productos y cotizaciones, con dashboard y gráficas. | React · Redux Toolkit · Chart.js · API en .NET 8 |
 | [**FitLife**](https://github.com/Gabriel-Garcia69/FitLifeBack) | API de una app de bienestar: autenticación, nutrición y notificaciones push programadas. *En equipo.* | NestJS · TypeScript · Supabase |
-| [**Abby's Tower**](https://gabriel-garcia69.github.io/#abbys-tower) | Videojuego en desarrollo: movimiento del jugador, cámara y sprites que cambian según la dirección. *En equipo.* | Unity 6 · C# |
+| [**Abby's Tower**](https://gabriel-garcia69.github.io/#abbys-tower) | Videojuego de acción 2.5D para PC, en pixel art sobre escenarios 3D, con ocho pisos y un jefe final. Trabajé en programación y arte. *En equipo.* | Unity 6 · C# · URP · Shader Graph |
 
 ---
 
