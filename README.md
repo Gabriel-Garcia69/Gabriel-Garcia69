@@ -38,10 +38,10 @@ Me gusta construir sistemas completos: la base de datos, la API y la interfaz qu
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| [**Endlez**](https://github.com/Gabriel-Garcia69/endlezback) | API de un e-commerce de moda: catálogo, carrito, pedidos, pagos con Mercado Pago y guías de envío con Pakke. *En equipo.* | ASP.NET Core 8 · EF Core · SQL Server · JWT |
-| [**EventsG**](https://github.com/Gabriel-Garcia69/EventsG) | Panel para administrar eventos, empresas, productos y cotizaciones, con dashboard y gráficas. | React · Redux Toolkit · Chart.js · API en .NET 8 |
+| [**Endlez**](https://endlez.com.mx) | API de un e-commerce de moda: catálogo, carrito, pedidos, pagos con Mercado Pago y guías de envío con Pakke. *En equipo.* | ASP.NET Core 8 · EF Core · SQL Server · JWT |
+| [**EventsG**](https://gabriel-garcia69.github.io/#eventsg) | Panel para administrar eventos, empresas, productos y cotizaciones, con dashboard y gráficas. | React · Redux Toolkit · Chart.js · API en .NET 8 |
 | [**FitLife**](https://github.com/Gabriel-Garcia69/FitLifeBack) | API de una app de bienestar: autenticación, nutrición y notificaciones push programadas. *En equipo.* | NestJS · TypeScript · Supabase |
-| [**Abby's Tower**](https://github.com/Gabriel-Garcia69/AbbysTower) | Videojuego en desarrollo: movimiento del jugador, cámara y sprites que cambian según la dirección. *En equipo.* | Unity 6 · C# |
+| [**Abby's Tower**](https://gabriel-garcia69.github.io/#abbys-tower) | Videojuego en desarrollo: movimiento del jugador, cámara y sprites que cambian según la dirección. *En equipo.* | Unity 6 · C# |
 
 ---
 
