@@ -1,7 +1,8 @@
 # Hola, soy Gabriel García Osorio 👋
 
-Estudiante de **Ingeniería en Desarrollo de Software** en la **Universidad Tecnológica de Cancún**.
-Me gusta construir sistemas completos: la base de datos, la API y la interfaz que usa la gente.
+**Desarrollador full stack, .NET y React**, y estudiante de **Ingeniería en Desarrollo y Gestión de Software** en la **Universidad Tecnológica de Cancún**.
+
+Diseño y desarrollo aplicaciones web y móviles para negocios: tiendas en línea, sistemas de reservas y cotizaciones, y paneles para administrar la operación diaria. Me encargo de todo el proceso, desde el análisis y la arquitectura hasta la puesta en producción, con C#, ASP.NET Core, SQL Server y React.
 
 > *Primero entender el problema; después, el código.*
 
